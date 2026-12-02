@@ -202,7 +202,7 @@ $('go3').onclick=()=>{
   $('tFood').textContent=food.replace(/^\S+\s/,'');
   $('tWhen').textContent=when;
   $('tNo').textContent='Un sí enorme';
-  const msg=`¡Acepto la invitación! 🎓🍽️ Vamos a celebrar nuestro cierre de pensum comiendo ${food.replace(/^\S+\s/,'').toLowerCase()} — ${when.toLowerCase()}. (Ni lo pensé dos veces 😂)`;
+  const msg=`¡Acepto la invitación! Vamos a celebrar nuestro cierre de pensum comiendo ${food.replace(/^\S+\s/,'').toLowerCase()} — ${when.toLowerCase()}. (Ni lo pensé dos veces, jaja)`;
   $('wa').href='https://wa.me/?text='+encodeURIComponent(msg);
   show('s4');confetti(260);
 };
